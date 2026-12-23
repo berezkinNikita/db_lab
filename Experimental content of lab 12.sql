@@ -1,3 +1,4 @@
+
 USE score_lab;
 SET @sid = 1;
 SET @name = NULL, @major = NULL;
@@ -102,3 +103,5 @@ ROLLBACK;
 
 SELECT COUNT(*) AS practice_rows FROM scores
 WHERE sid = 1 AND cid = 102;
+
+SELECT * FROM score_lab.students;
